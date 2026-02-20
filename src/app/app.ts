@@ -1,12 +1,17 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('mi-app-angular');
+export class AppComponent {
+  // Variable para controlar la visibilidad
+  isPasswordVisible: boolean = false;
+
+  // Función para alternar el estado
+  togglePassword() {
+    this.isPasswordVisible = !this.isPasswordVisible;
+  }
 }

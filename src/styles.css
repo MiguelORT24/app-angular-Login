@@ -1,1 +1,157 @@
-/* You can add global styles to this file, and also import other style files */
+/* ========================================
+   🌌 POKEDEX MODERNA THEME
+   ======================================== */
+
+:root {
+  /* ===== BRAND ===== */
+  --color-primary: #1E3A8A;       /* Azul profundo */
+  --color-primary-light: #3B82F6; /* Azul UI */
+  --color-accent: #FACC15;        /* Amarillo suave */
+  --color-accent-strong: #EAB308;
+
+  /* ===== BACKGROUND ===== */
+  --color-background: #F3F4F6;    /* Gris muy claro */
+  --color-surface: #FFFFFF;       /* Blanco */
+  --color-border: #E5E7EB;
+
+  /* ===== STATUS ===== */
+  --color-success: #7C3AED;       /* Morado elegante */
+  --color-danger: #EF4444;
+  --color-warning: #F59E0B;
+
+  /* ===== TEXT ===== */
+  --color-text: #111827;
+  --color-text-muted: #6B7280;
+}
+
+
+/* ========================================
+   🌍 GLOBAL
+   ======================================== */
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  font-family: 'Segoe UI', sans-serif;
+  color: var(--color-text);
+}
+
+
+/* ========================================
+   🧩 UTILITIES
+   ======================================== */
+
+.bg-primary {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.bg-surface {
+  background-color: var(--color-surface);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-accent {
+  color: var(--color-accent-strong);
+}
+
+.text-success {
+  color: var(--color-success);
+}
+
+.border-soft {
+  border: 1px solid var(--color-border);
+}
+
+
+/* ========================================
+   🔘 BUTTONS
+   ======================================== */
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-light);
+}
+
+.btn-accent {
+  background-color: var(--color-accent);
+  color: var(--color-text);
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-accent:hover {
+  background-color: var(--color-accent-strong);
+}
+
+
+/* ========================================
+   📦 CARDS
+   ======================================== */
+
+.card {
+  background-color: var(--color-surface);
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid var(--color-border);
+  box-shadow: 0 6px 20px rgba(30, 58, 138, 0.08);
+}
+
+
+/* ========================================
+   🧢 NAVBAR
+   ======================================== */
+
+.navbar {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 16px 24px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Centrado del Login */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.login-card {
+  width: 80%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Mejora visual para los inputs al hacer foco */
+input:focus {
+  border-color: var(--color-primary-light) !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.avatar-container {
+  transition: transform 0.3s ease;
+  display: block;
+}
+
+/* Efecto opcional: que el mono se mueva un poquito al cambiar */
+.avatar-container:active {
+  transform: scale(1.1);
+}
